@@ -93,7 +93,7 @@ tests/Feature/             # Pruebas de la API
 Requisitos: **PHP 8.3+**, **Composer** y **Node.js 20+**.
 
 ```bash
-git clone https://github.com/TU-USUARIO/fluxora.git
+git clone https://github.com/Smith13-17/fluxora.git
 cd fluxora
 
 composer install
@@ -156,7 +156,7 @@ Todas las rutas (excepto `login`) requieren el encabezado `Authorization: Bearer
 ## Autor
 
 **Marlon Sandino** · Desarrollador Full Stack (Laravel · Vue · React)
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO) · [GitHub](https://github.com/TU-USUARIO)
+[LinkedIn](https://www.linkedin.com/in/marlon-smith-sandino-serrato-13053a335/) · [GitHub](https://github.com/Smith13-17)
 
 ## Licencia
 
